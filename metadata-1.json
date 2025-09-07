@@ -1,0 +1,5 @@
+{
+  "name": "Analisi Dati Magazzino",
+  "description": "Una web application per confrontare file Excel di giacenze di magazzino e ordini di vendita, fornendo un'analisi consolidata per i responsabili.",
+  "requestFramePermissions": []
+}

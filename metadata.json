@@ -1,0 +1,5 @@
+{
+  "name": " prova online cgs con codice per andare on line",
+  "description": "An application for a manager to analyze Excel files uploaded by warehouse and sales force teams. It provides a dashboard to compare 'tot' columns from different files.",
+  "requestFramePermissions": []
+}
